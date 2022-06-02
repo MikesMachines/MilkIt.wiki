@@ -1,4 +1,4 @@
-# Sound
+# Causes
 
 This machine is not silent. I don't think it is loud - a TV would drown out the noise a few rooms over. I'll try to get some videos up so you can hear it. I have not put in any effort into making it quieter. There are several things that would definitely help:
 
