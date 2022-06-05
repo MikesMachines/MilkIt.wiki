@@ -6,7 +6,7 @@ Online stores like Amazon have resellers that often lack detailed knowledge in t
 1.	Try to get products like cylinders and solenoids that come with threaded push to connect adapters. These have always been fine for me. The thread is specific to the device, not the entire system. Each solenoid and cylinder can use different threads, that doesn’t matter. The tube is what connects them together.
 2.	Be wary of any product that shows a measurement of pipe threaded hole openings. This can be a sign the vendor doesn't know the opening size isn't enough info. Don't bother asking the vendor what the thread is if they didn’t know how important it was to list it.  
 3.	Read the reviews. If people are saying they had issues, it is quite likely the product is listed wrong. I bought a solenoid listed as 1/4" NPT, but it clearly wasn't. Going back to the reviews I could have saved the time and money.
-4.	Be cautious on products listed with "PT" threads. PT and NPT are not interchangeable. It is interchangeable with BSPT. I've seen a lot of listings 
+4.	PT threads are the same as BSPT and JIS. PT and NPT are not interchangeable. 
 
 # Tube
 
