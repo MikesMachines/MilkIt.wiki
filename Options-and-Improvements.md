@@ -7,3 +7,7 @@ Simplify the one way valves by using male threaded check valves connected into a
 
 ![ThreadedOneWayValves](https://user-images.githubusercontent.com/105053125/170198962-324e99a3-63ff-408d-9a02-2716e83246ee.jpg)
 .
+# Cylinder Mount
+
+Using a pivot mount on the cylinder should decrease the lateral force on the rod, improving life of the cylinder and decreasing the force required from the motor. This hasn't been tested. A center pivot mount would provide the most benefits, however they are not readily available.
+
