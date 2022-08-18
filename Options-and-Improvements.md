@@ -6,14 +6,13 @@ This is a list of known improvements and options available.
 FIXED
 Update to one way valves:
 
-I found inexpensive, NPT & PT threaded one way valves with a very low cracking pressure. This greatly simplifies the connections. There are several options for installation. If you get two of the same valve, you can connect one "backwards" into the rear port of the solenoid. That's not a goal to have, just a tip if you're using parts on hand.
+I found inexpensive, NPT & PT threaded one way valves with a very low cracking pressure. This greatly simplifies the connections. There are several options for installation. If you get two of the same valve, you can connect one "backwards" into the rear port of the solenoid. That's not a goal to have, just a tip if you're using parts on hand. <p>
 
-Do NOT get the ones with the push to connect end. Those have higher cracking pressures and don't work well here.
-
+Do NOT get the ones with the push to connect end. Those have higher cracking pressures and don't work well here. <p>
 Here's the store and the two valves I'm using currently:
-https://naigesi.aliexpress.com/store/1101462943
-AKB02B-02S
-AKB02A-02S
+* https://naigesi.aliexpress.com/store/1101462943
+* AKB02B-02S
+* AKB02A-02S
 
 
 <del>Simplify the one way valves by using male threaded check valves connected into a manifold. The solenoids connect directly to the valves and the manifold can use push connect fittings, or a 1/4" male NPT thread directly to the cylinder. The issue is inexpensive threaded check valves require more pressure to operate. The cheapest I can find with min operating (also called cracking) pressure close to the barbed plastic ones are around $50 each. I learn this info after hooking up the $10 ones I got on Amazon.
