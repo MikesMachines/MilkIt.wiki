@@ -14,6 +14,9 @@ Here's the store and the two valves I'm using currently:
 * AKB02B-02S
 * AKB02A-02S
 
+There's actually no need for any tubing to the one way valves now. They can connect directly to a manifold ($10 for a pair of 5 port ones, shown here) with a male / male NPT adapter. If the valves are available male / male that would be an option also. 
+
+![One way valve improvements. ](https://github.com/MikesMachines/MilkIt/blob/main/media/machines/NewCheckValves.jpg)
 
 <del>Simplify the one way valves by using male threaded check valves connected into a manifold. The solenoids connect directly to the valves and the manifold can use push connect fittings, or a 1/4" male NPT thread directly to the cylinder. The issue is inexpensive threaded check valves require more pressure to operate. The cheapest I can find with min operating (also called cracking) pressure close to the barbed plastic ones are around $50 each. I learn this info after hooking up the $10 ones I got on Amazon.
 
