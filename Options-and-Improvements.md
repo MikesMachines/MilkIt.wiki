@@ -14,7 +14,7 @@ Here's the store and the two valves I'm using currently:
 * AKB02B-02S
 * AKB02A-02S
 
-There's actually no need for any tubing to the one way valves now. They can connect directly to a manifold ($10 for a pair of 5 port ones, shown here) with a male / male NPT adapter. If the valves are available male / male that would be an option also. 
+There's actually no need for any tubing to the one way valves now. They can connect directly to a manifold ($10 for a pair of 5 port ones, shown here) with a male / male NPT adapter. If the valves are available male / male that would be an option also. You can't install them side by side in the manifold, the second one installed will bump into the other one, even if you remove the coil. 
 
 ![One way valve improvements. ](https://github.com/MikesMachines/MilkIt/blob/main/media/machines/NewCheckValves.jpg)
 
