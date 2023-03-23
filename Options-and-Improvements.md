@@ -18,11 +18,8 @@ There's actually no need for any tubing to the one way valves now. They can conn
 
 ![One way valve improvements. ](https://github.com/MikesMachines/MilkIt/blob/main/media/machines/NewCheckValves.jpg)
 
-<del>Simplify the one way valves by using male threaded check valves connected into a manifold. The solenoids connect directly to the valves and the manifold can use push connect fittings, or a 1/4" male NPT thread directly to the cylinder. The issue is inexpensive threaded check valves require more pressure to operate. The cheapest I can find with min operating (also called cracking) pressure close to the barbed plastic ones are around $50 each. I learn this info after hooking up the $10 ones I got on Amazon.
 
-![ThreadedOneWayValves](https://user-images.githubusercontent.com/105053125/170198962-324e99a3-63ff-408d-9a02-2716e83246ee.jpg) </del>
-.
-# Cylinder Mount
+Here's a view of individual parts. All are 1/4 NPT threaded:
 
-Using a pivot mount on the cylinder should decrease the lateral force on the rod, improving life of the cylinder and decreasing the force required from the motor. This hasn't been tested. A center pivot mount would provide the most benefits, however they are not readily available.
+![One way valves. ](https://github.com/MikesMachines/MilkIt/blob/main/media/machines/ThreadedOnewayValves.jpg)
 
