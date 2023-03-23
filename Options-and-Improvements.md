@@ -3,7 +3,6 @@ This is a list of known improvements and options available.
 
 # One way valves
 
-FIXED
 Update to one way valves:
 
 I found inexpensive, NPT & PT threaded one way valves with a very low cracking pressure. This greatly simplifies the connections. There are several options for installation. If you get two of the same valve, you can connect one "backwards" into the rear port of the solenoid. That's not a goal to have, just a tip if you're using parts on hand. <p>
@@ -19,7 +18,7 @@ There's actually no need for any tubing to the one way valves now. They can conn
 ![One way valve improvements. ](https://github.com/MikesMachines/MilkIt/blob/main/media/machines/NewCheckValves.jpg)
 
 
-Here's a view of individual parts. All are 1/4 NPT threaded:
+### Here's a view of individual parts.  All are 1/4 NPT threaded (with too much tape on the threads!):
 
 ![One way valves. ](https://github.com/MikesMachines/MilkIt/blob/main/media/machines/ThreadedOnewayValves.jpg)
 
